@@ -110,4 +110,4 @@ In `both` mode, mic and system audio run as independent pipelines in separate th
 
 ## Relationship to transcribe-rs
 
-This CLI depends on the [`transcribe-rs`](../transcribe-rs/) library which provides the Whisper and Parakeet transcription engines. The CLI handles audio capture, VAD, the processing pipeline, and output — `transcribe-rs` handles model loading and inference.
+This CLI depends on the [`transcribe-rs`](https://github.com/cjpais/transcribe-rs) library (include locally at `../transcribe-rs/`) which provides the Whisper and Parakeet transcription engines. The CLI handles audio capture, VAD, the processing pipeline, and output — `transcribe-rs` handles model loading and inference.
